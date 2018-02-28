@@ -1,1 +1,1 @@
-appInstallManager &copy | Všechna práva vyhrazena | All rights reserved
+appInstallManager (c) | Všechna práva vyhrazena | All rights reserved
