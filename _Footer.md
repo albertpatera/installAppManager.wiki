@@ -1,0 +1,1 @@
+appInstallManager &copy | Všechna práva vyhrazena | All rights reserved
